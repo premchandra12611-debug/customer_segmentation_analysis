@@ -56,7 +56,7 @@ This project performs Customer Segmentation using RFM (Recency, Frequency, Monet
 ![Top Customers](screenshots/04_top_customers.png)
 
 ### 📊 Business Insights
-![Business Insights](screenshots/05_business_insights.png
+![Business Insights](screenshots/05_business_insights.png)
 
 ---
 
