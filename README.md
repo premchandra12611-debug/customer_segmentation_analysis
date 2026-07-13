@@ -1,6 +1,13 @@
 
 # 🛒 Customer Segmentation Dashboard
 
+## 🔗 Project Links
+
+- 🌐 **Live Demo:** https://customersegmentationanalysis-tnvbtqnaentxcokgunisyo.streamlit.app/
+- 💻 **GitHub Repository:** https://github.com/premchandra12611-debug/customer_segmentation_analysis
+
+---
+
 ## 📌 Project Overview
 
 This project performs Customer Segmentation using RFM (Recency, Frequency, Monetary) Analysis on the Online Retail dataset. It helps businesses identify valuable customers, loyal customers, and potential loyalists through an interactive Streamlit dashboard.
